@@ -1,3 +1,6 @@
+<img width="3294" height="784" alt="Diagrama TPFINAL (1)" src="https://github.com/user-attachments/assets/6dbfee48-8fcc-4389-992f-6762df3734af" />
+
+---
 Explicacion breve de cada clase y estereotipo DDD:
 **# Core Domain**
 * destino (aggregate root): representa un destino turistico, es el centro de la informacion y se encarga de coordinar el acceso a sus objetos de valor y entidades que estan relacionadas
