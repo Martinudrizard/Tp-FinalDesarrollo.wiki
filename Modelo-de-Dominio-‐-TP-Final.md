@@ -1,4 +1,6 @@
-<img width="3294" height="784" alt="Diagrama TPFINAL (1)" src="https://github.com/user-attachments/assets/6dbfee48-8fcc-4389-992f-6762df3734af" />
+
+<img width="3294" height="784" alt="Diagrama TPFINAL (1)" src="https://github.com/user-attachments/assets/7153daab-304b-4f1c-bf75-ac03cba247db" />
+
 
 ---
 Explicacion breve de cada clase y estereotipo DDD:
@@ -13,9 +15,11 @@ Explicacion breve de cada clase y estereotipo DDD:
 * Coordenadas: se define por latitud y longitud. Solo importa el valor de sus atributos
 * Preferecia: representa configuraciones del usuario
 
-**# Domain Service**
+**# Domain Service*
 DestinoService: tiene logica de negocio relacionada con busqueda/actualizacion de destinos y consulta a APIs externas
-NotificiacionService: se encarga del envio y procesamiento de notificaciones
+Notificiacion
+
+Service: se encarga del envio y procesamiento de notificaciones
 BusquedaService: tiene la logica de registrar y generar resultados de busqueda
 
 **# Repositories**
