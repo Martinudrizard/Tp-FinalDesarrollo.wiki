@@ -1,5 +1,7 @@
 
-<img width="3294" height="784" alt="Diagrama TPFINAL (1)" src="https://github.com/user-attachments/assets/7153daab-304b-4f1c-bf75-ac03cba247db" />
+<img width="3294" height="784" alt="Diagrama TPFINAL (1)" src="https://github.com/user-attachments/assets/a0143648-3555-45b7-aa0a-8cc49c3d45a8" />
+
+
 
 
 ---
